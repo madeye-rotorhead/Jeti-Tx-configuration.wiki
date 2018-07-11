@@ -1,6 +1,6 @@
 # Task definition
 
-Most ESCs have "autorotation bailout" mode. In this mode, slow start is disabled, and spool up happens very fast when the throttle hold is released. If this happens on the ground, [you might get lucky](https://www.youtube.com/watch?v=YOh9RTT802w), but most likely, this will result in a crash.
+Most ESCs have "autorotation bailout" mode. In this mode, slow start is disabled, and spool up happens very fast when the throttle hold is released. If this happens on the ground, [you might get lucky](https://www.youtube.com/watch?v=YOh9RTT802w), but most likely, will result in a crash.
 
 Need to configure the transmitter in such a way that an audible alarm is issued all the time while the autorotation bailout is active.
 
