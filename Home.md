@@ -5,3 +5,5 @@
 * [[DR and Expo]]
 * [[Autorotation Bailout Alarm]]
 * Rescue Alarms: [[activated]], [[denied]], [[expired]]
+***
+* [[Cross Reference]] (sequencers, logical switches, mixes, sounds)
