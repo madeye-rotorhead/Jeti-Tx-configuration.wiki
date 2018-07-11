@@ -39,3 +39,5 @@ This sequencer is for [[Throttle Hold Release Delay]].
 ### Q2: `bailout.wav`, no delay, repeat
 
 NOTE: choose a bailout alarm that will not drown the rotor sound, you definitely want to hear your rotor while autorotating.
+
+This solution [was originally published on 2015-10-12 on helifreak.com](https://www.helifreak.com/showthread.php?t=716686).
