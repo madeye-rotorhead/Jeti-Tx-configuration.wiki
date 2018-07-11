@@ -7,7 +7,7 @@ Need to configure the transmitter in such a way that an audible alarm is issued 
 ## Sequencers
 
 ### Q1
-This sequencer is for [Throttle Hold Release Delay].
+This sequencer is for [[Throttle Hold Release Delay]].
 
 * Time/value: 0% @0.0s, 100% @2.0s onward.
 * Overwrite channel: `Armed`
