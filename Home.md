@@ -4,6 +4,6 @@
 * [[Head Speed Selection Announcement]]
 * [[DR and Expo]]
 * [[Autorotation Bailout Alarm]]
-* Rescue Alarms: [[activated]], [[denied]], [[expired]]
+* [[Rescue Alarms|Rescue Alarm]]: activated, denied, expired
 ***
 * [[Cross Reference]] (sequencers, logical switches, mixes, sounds)
