@@ -27,11 +27,11 @@ This sequencer is for [[Throttle Hold Release Delay]].
 
 ### L1 `Hot`
 
-`Q1` AND Throttle Hold in "fly" position
+`Q1` _AND_ Throttle Hold in "fly" position
 
 ### L2 'AR Hot'
 
-`Q2` AND Throttle Hold in "hold" position
+`Q2` _AND_ Throttle Hold in "hold" position
 
 ## Sounds on event
 
