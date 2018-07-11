@@ -5,5 +5,6 @@
 * [[DR and Expo]]
 * [[Autorotation Bailout Alarm]]
 * [[Rescue Alarms|Rescue Alarm]]: activated, denied, expired
+* [[Flight Modes]]
 ***
 * [[Cross Reference]] (sequencers, logical switches, mixes, sounds)
