@@ -4,7 +4,7 @@ FBL "Rescue" function is invasive, and will be destructive if activated unintent
 
 ## Possible denial reasons
 
-* Throttle hold is active. It would be catastrophic to try to activate rescue on the ground or on the bench.
-* Autorotation bailout is active. Rescue may not work properly in this case, need more research to determine.
+* Throttle hold is active. It would be catastrophic to activate rescue on the ground or on the bench.
+* Autorotation bailout is active. [This post](https://www.helifreak.com/showthread.php?t=808811#post7600623) contains a perfect summary of why this is an extremely bad idea.
 
 (to be continued)
