@@ -2,6 +2,6 @@
 
 * [[Throttle Hold Release Delay]]
 * [[Head Speed Selection Announcement]]
-* [[DR & Expo]]
+* [[DR and Expo]]
 * [[Autorotation Bailout Alarm]]
 * Rescue Alarms: [[activated]], [[denied]], [[expired]]
