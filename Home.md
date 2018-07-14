@@ -8,3 +8,6 @@
 * [[Flight Modes]]
 ***
 * [[Cross Reference]] (sequencers, logical switches, mixes, sounds)
+***
+## Done by other people
+* [Many uses to Jeti logic. List yours](https://www.rcgroups.com/forums/showthread.php?2409139-Many-uses-to-Jeti-logic-List-yours)
